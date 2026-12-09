@@ -1,0 +1,84 @@
+{
+  "bay-01": {
+    "calibration": [
+      "bay-01-n1"
+    ],
+    "rollback": [],
+    "guide": [
+      "bay-01-n3"
+    ],
+    "ledger": []
+  },
+  "bay-02": {
+    "calibration": [],
+    "rollback": [
+      "bay-02-n1"
+    ],
+    "guide": [],
+    "ledger": [
+      "bay-02-n2"
+    ]
+  },
+  "bay-03": {
+    "calibration": [],
+    "rollback": [],
+    "guide": [
+      "bay-03-n3"
+    ],
+    "ledger": [
+      "bay-03-n4"
+    ]
+  },
+  "bay-04": {
+    "calibration": [],
+    "rollback": [
+      "bay-04-n2"
+    ],
+    "guide": [],
+    "ledger": []
+  },
+  "bay-05": {
+    "calibration": [
+      "bay-05-n1"
+    ],
+    "rollback": [],
+    "guide": [
+      "bay-05-n2"
+    ],
+    "ledger": [
+      "bay-05-n3"
+    ]
+  },
+  "bay-06": {
+    "calibration": [
+      "bay-06-n1"
+    ],
+    "rollback": [
+      "bay-06-n2"
+    ],
+    "guide": [],
+    "ledger": [
+      "bay-06-n3"
+    ]
+  },
+  "bay-07": {
+    "calibration": [],
+    "rollback": [],
+    "guide": [],
+    "ledger": []
+  },
+  "bay-08": {
+    "calibration": [
+      "bay-08-n3"
+    ],
+    "rollback": [
+      "bay-08-n4"
+    ],
+    "guide": [
+      "bay-08-n2"
+    ],
+    "ledger": [
+      "bay-08-n1"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "profile": "bay-01",
+    "requirement": "calibration",
+    "note": "bay-01-n1",
+    "quote": "I calibrated a temperature probe at the loading bay against a reference thermometer."
+  },
+  {
+    "profile": "bay-01",
+    "requirement": "rollback",
+    "note": "bay-01-n2",
+    "quote": "I watched a rollback rehearsal from the control room."
+  },
+  {
+    "profile": "bay-01",
+    "requirement": "guide",
+    "note": "bay-01-n3",
+    "quote": "I wrote an operator guide for the night shift."
+  },
+  {
+    "profile": "bay-01",
+    "requirement": "ledger",
+    "note": "bay-01-n4",
+    "quote": "The next milestone is a ledger reconciliation."
+  },
+  {
+    "profile": "bay-02",
+    "requirement": "rollback",
+    "note": "bay-02-n1",
+    "quote": "I rehearsed the rollback before the conveyor update."
+  },
+  {
+    "profile": "bay-02",
+    "requirement": "ledger",
+    "note": "bay-02-n2",
+    "quote": "I reconciled the shipment ledger against the scanner export."
+  },
+  {
+    "profile": "bay-02",
+    "requirement": "guide",
+    "note": "bay-02-n3",
+    "quote": "I reviewed an operator guide written by the installation team."
+  },
+  {
+    "profile": "bay-02",
+    "requirement": "calibration",
+    "note": "bay-02-n99",
+    "quote": "I calibrated a temperature probe in the field."
+  },
+  {
+    "profile": "bay-03",
+    "requirement": "calibration",
+    "note": "bay-03-n1",
+    "quote": "I plan to calibrate a pressure sensor after commissioning."
+  },
+  {
+    "profile": "bay-03",
+    "requirement": "rollback",
+    "note": "bay-03-n2",
+    "quote": "The controls team rehearsed the rollback while I logged timestamps."
+  },
+  {
+    "profile": "bay-03",
+    "requirement": "guide",
+    "note": "bay-03-n3",
+    "quote": "I authored a handover guide for the operators."
+  },
+  {
+    "profile": "bay-03",
+    "requirement": "ledger",
+    "note": "bay-03-n4",
+    "quote": "I reconciled the shipment ledger after the migration."
+  },
+  {
+    "profile": "bay-04",
+    "requirement": "calibration",
+    "note": "bay-04-n1",
+    "quote": "I calibrated a pressure sensor on a virtual twin."
+  },
+  {
+    "profile": "bay-04",
+    "requirement": "rollback",
+    "note": "bay-04-n2",
+    "quote": "I tested the fallback procedure by restoring the previous release on a spare controller."
+  },
+  {
+    "profile": "bay-04",
+    "requirement": "guide",
+    "note": "bay-04-n3",
+    "quote": "I read the operator guide before the maintenance window."
+  },
+  {
+    "profile": "bay-05",
+    "requirement": "calibration",
+    "note": "bay-05-n1",
+    "quote": "I checked a dock probe against a certified reference and adjusted the offset."
+  },
+  {
+    "profile": "bay-05",
+    "requirement": "guide",
+    "note": "bay-05-n2",
+    "quote": "I wrote an operator guide for clearing blocked totes."
+  },
+  {
+    "profile": "bay-05",
+    "requirement": "ledger",
+    "note": "bay-05-n3",
+    "quote": "I compared manifest totals line by line and resolved every discrepancy."
+  },
+  {
+    "profile": "bay-06",
+    "requirement": "calibration",
+    "note": "bay-06-n1",
+    "quote": "I calibrated a humidity sensor on the sorting line."
+  },
+  {
+    "profile": "bay-06",
+    "requirement": "rollback",
+    "note": "bay-06-n2",
+    "quote": "I rehearsed the rollback on the spare station."
+  },
+  {
+    "profile": "bay-06",
+    "requirement": "ledger",
+    "note": "bay-06-n3",
+    "quote": "I reconciled the shipment ledger with the weighbridge records."
+  },
+  {
+    "profile": "bay-06",
+    "requirement": "guide",
+    "note": "bay-06-n4",
+    "quote": "I hope to write a handover guide next month."
+  },
+  {
+    "profile": "bay-07",
+    "requirement": "calibration",
+    "note": "bay-07-n1",
+    "quote": "My job title was Sensor Calibration Lead."
+  },
+  {
+    "profile": "bay-07",
+    "requirement": "guide",
+    "note": "bay-07-n2",
+    "quote": "I attended an operator guide walkthrough."
+  },
+  {
+    "profile": "bay-07",
+    "requirement": "rollback",
+    "note": "bay-07-n3",
+    "quote": "The rollback and ledger work belonged to the vendor."
+  },
+  {
+    "profile": "bay-07",
+    "requirement": "ledger",
+    "note": "bay-07-n3",
+    "quote": "The rollback and ledger work belonged to the vendor."
+  },
+  {
+    "profile": "bay-08",
+    "requirement": "ledger",
+    "note": "bay-08-n1",
+    "quote": "I reconciled the shipment ledger after the trial."
+  },
+  {
+    "profile": "bay-08",
+    "requirement": "guide",
+    "note": "bay-08-n2",
+    "quote": "I wrote an operator guide for every lane."
+  },
+  {
+    "profile": "bay-08",
+    "requirement": "calibration",
+    "note": "bay-08-n3",
+    "quote": "I calibrated a temperature probe beside the return lane."
+  }
+]

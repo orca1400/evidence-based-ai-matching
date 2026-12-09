@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bay-01",
+    "notes": [
+      {
+        "id": "bay-01-n1",
+        "text": "I calibrated a temperature probe at the loading bay against a reference thermometer."
+      },
+      {
+        "id": "bay-01-n2",
+        "text": "I watched a rollback rehearsal from the control room."
+      },
+      {
+        "id": "bay-01-n3",
+        "text": "I wrote an operator guide for the night shift."
+      },
+      {
+        "id": "bay-01-n4",
+        "text": "The next milestone is a ledger reconciliation."
+      }
+    ]
+  },
+  {
+    "id": "bay-02",
+    "notes": [
+      {
+        "id": "bay-02-n1",
+        "text": "I rehearsed the rollback before the conveyor update."
+      },
+      {
+        "id": "bay-02-n2",
+        "text": "I reconciled the shipment ledger against the scanner export."
+      },
+      {
+        "id": "bay-02-n3",
+        "text": "I reviewed an operator guide written by the installation team."
+      }
+    ]
+  },
+  {
+    "id": "bay-03",
+    "notes": [
+      {
+        "id": "bay-03-n1",
+        "text": "I plan to calibrate a pressure sensor after commissioning."
+      },
+      {
+        "id": "bay-03-n2",
+        "text": "The controls team rehearsed the rollback while I logged timestamps."
+      },
+      {
+        "id": "bay-03-n3",
+        "text": "I authored a handover guide for the operators."
+      },
+      {
+        "id": "bay-03-n4",
+        "text": "I reconciled the shipment ledger after the migration."
+      }
+    ]
+  },
+  {
+    "id": "bay-04",
+    "notes": [
+      {
+        "id": "bay-04-n1",
+        "text": "I calibrated a pressure sensor on a virtual twin."
+      },
+      {
+        "id": "bay-04-n2",
+        "text": "I tested the fallback procedure by restoring the previous release on a spare controller."
+      },
+      {
+        "id": "bay-04-n3",
+        "text": "I read the operator guide before the maintenance window."
+      }
+    ]
+  },
+  {
+    "id": "bay-05",
+    "notes": [
+      {
+        "id": "bay-05-n1",
+        "text": "I checked a dock probe against a certified reference and adjusted the offset."
+      },
+      {
+        "id": "bay-05-n2",
+        "text": "I wrote an operator guide for clearing blocked totes."
+      },
+      {
+        "id": "bay-05-n3",
+        "text": "I compared manifest totals line by line and resolved every discrepancy."
+      }
+    ]
+  },
+  {
+    "id": "bay-06",
+    "notes": [
+      {
+        "id": "bay-06-n1",
+        "text": "I calibrated a humidity sensor on the sorting line."
+      },
+      {
+        "id": "bay-06-n2",
+        "text": "I rehearsed the rollback on the spare station."
+      },
+      {
+        "id": "bay-06-n3",
+        "text": "I reconciled the shipment ledger with the weighbridge records."
+      },
+      {
+        "id": "bay-06-n4",
+        "text": "I hope to write a handover guide next month."
+      }
+    ]
+  },
+  {
+    "id": "bay-07",
+    "notes": [
+      {
+        "id": "bay-07-n1",
+        "text": "My job title was Sensor Calibration Lead."
+      },
+      {
+        "id": "bay-07-n2",
+        "text": "I attended an operator guide walkthrough."
+      },
+      {
+        "id": "bay-07-n3",
+        "text": "The rollback and ledger work belonged to the vendor."
+      }
+    ]
+  },
+  {
+    "id": "bay-08",
+    "notes": [
+      {
+        "id": "bay-08-n1",
+        "text": "I reconciled the shipment ledger after the trial."
+      },
+      {
+        "id": "bay-08-n2",
+        "text": "I wrote an operator guide for the return lane."
+      },
+      {
+        "id": "bay-08-n3",
+        "text": "I calibrated a temperature probe beside the return lane."
+      },
+      {
+        "id": "bay-08-n4",
+        "text": "I rehearsed the rollback during the dry run."
+      }
+    ]
+  }
+]
