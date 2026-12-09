@@ -1,0 +1,83 @@
+{
+  "profiles": 8,
+  "decisions": 32,
+  "keyword_baseline": {
+    "tp": 17,
+    "fp": 12,
+    "fn": 0,
+    "tn": 3,
+    "precision": 0.5862,
+    "recall": 1.0,
+    "f1": 0.7391
+  },
+  "proposal_only": {
+    "tp": 16,
+    "fp": 13,
+    "fn": 1,
+    "tn": 2,
+    "precision": 0.5517,
+    "recall": 0.9412,
+    "f1": 0.6957
+  },
+  "verified": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 4,
+    "tn": 14,
+    "precision": 0.9286,
+    "recall": 0.7647,
+    "f1": 0.8387
+  },
+  "verified_citations": {
+    "reference_supported": 13,
+    "returned": 14,
+    "precision": 0.9286
+  },
+  "verified_errors": [
+    {
+      "profile": "bay-04",
+      "requirement": "calibration",
+      "predicted": "supported",
+      "reference_notes": [],
+      "cited_notes": [
+        "bay-04-n1"
+      ]
+    },
+    {
+      "profile": "bay-05",
+      "requirement": "calibration",
+      "predicted": "needs_review",
+      "reference_notes": [
+        "bay-05-n1"
+      ],
+      "cited_notes": []
+    },
+    {
+      "profile": "bay-05",
+      "requirement": "ledger",
+      "predicted": "needs_review",
+      "reference_notes": [
+        "bay-05-n3"
+      ],
+      "cited_notes": []
+    },
+    {
+      "profile": "bay-08",
+      "requirement": "rollback",
+      "predicted": "needs_review",
+      "reference_notes": [
+        "bay-08-n4"
+      ],
+      "cited_notes": []
+    },
+    {
+      "profile": "bay-08",
+      "requirement": "guide",
+      "predicted": "needs_review",
+      "reference_notes": [
+        "bay-08-n2"
+      ],
+      "cited_notes": []
+    }
+  ]
+}
